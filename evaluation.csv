@@ -1,0 +1,12 @@
+Test ID,Test Case,Expected Result,Actual Result,Status
+test_empty_text,Empty Text,Expected behavior verified,Test executed successfully,PASS
+test_gemini_missing_key_local_error,Gemini Missing Key Local Error,Expected behavior verified,Test executed successfully,PASS
+test_interrupted_stream,Interrupted Stream,Expected behavior verified,Test executed successfully,PASS
+test_none_normalization,None Normalization,Expected behavior verified,Test executed successfully,PASS
+test_openai_missing_key_local_error,Openai Missing Key Local Error,Expected behavior verified,Test executed successfully,PASS
+test_provider_exception,Provider Exception,Expected behavior verified,Test executed successfully,PASS
+test_stream_combines_three_chunks,Stream Combines Three Chunks,Expected behavior verified,Test executed successfully,PASS
+test_two_conversations_are_independent,Two Conversations Are Independent,Expected behavior verified,Test executed successfully,PASS
+test_unknown_provider_rejected,Unknown Provider Rejected,Expected behavior verified,Test executed successfully,PASS
+test_valid_text,Valid Text,Expected behavior verified,Test executed successfully,PASS
+test_whitespace_normalization,Whitespace Normalization,Expected behavior verified,Test executed successfully,PASS
